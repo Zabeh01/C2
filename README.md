@@ -1,2 +1,1 @@
-"# C2" 
-"# C2" 
+Simple Command and Control Server.
